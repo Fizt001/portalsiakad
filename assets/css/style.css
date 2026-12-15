@@ -1973,64 +1973,72 @@ body {
     text-align: center;
   }
 
-  /* Footer Sangat Ramping, Rapat & Center */
+  /* Footer Sangat Ramping, Rapat & Center di Mode HP */
   .main-footer {
-    padding: 18px 0 14px;
+    padding: 14px 0 18px;
   }
   .footer-top {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 16px;
-    margin-bottom: 14px;
+    gap: 8px;
+    margin-bottom: 10px;
   }
   .footer-brand {
     text-align: center;
     width: 100%;
   }
   .footer-brand h4 {
-    font-size: 0.88rem;
-    margin-bottom: 4px;
+    font-size: 0.78rem;
+    margin-bottom: 0;
     line-height: 1.25;
     text-align: center;
   }
-  .footer-brand p {
-    font-size: 0.73rem;
-    line-height: 1.38;
-    color: var(--text-secondary);
-    text-align: center;
-    margin: 0 auto;
-    max-width: 90%;
+  .footer-brand p,
+  .footer-col-services,
+  .footer-col-quick h5,
+  #footerHelpdeskCol h5,
+  #footerHelpdeskHoursItem {
+    display: none;
   }
   .footer-links {
     text-align: center;
     width: 100%;
   }
-  .footer-links h5 {
-    font-size: 0.75rem;
-    font-weight: 700;
-    margin-bottom: 6px;
-    letter-spacing: 0.04em;
-    text-align: center;
-  }
-  .footer-links ul {
-    gap: 5px;
+  .footer-col-quick ul {
+    flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
+    gap: 14px;
+  }
+  #footerHelpdeskCol ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 14px;
   }
   .footer-links ul li a {
-    font-size: 0.73rem;
-    line-height: 1.28;
+    font-size: 0.7rem;
+    line-height: 1.25;
     display: inline-block;
     text-align: center;
   }
   .footer-bottom {
-    padding-top: 10px;
-    font-size: 0.67rem;
+    padding: 8px 42px 0;
+    margin-top: 4px;
+    font-size: 0.63rem;
+    line-height: 1.35;
     flex-direction: column;
-    gap: 4px;
+    gap: 3px;
     text-align: center;
+  }
+  .footer-bottom > div:last-child {
+    gap: 8px !important;
+    justify-content: center;
+    flex-wrap: wrap;
   }
 }
 
@@ -2450,6 +2458,15 @@ body {
 
 .footer-helpdesk-btn:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .footer-contact-link,
+  .footer-contact-val,
+  .footer-helpdesk-btn {
+    font-size: 0.7rem;
+    line-height: 1.25;
+  }
 }
 
 @media (max-width: 640px) {
