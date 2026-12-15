@@ -842,7 +842,7 @@ body {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px;
 }
 
 .icon-wrapper {
@@ -852,6 +852,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--border-color);
   color: var(--card-accent);
@@ -866,16 +867,20 @@ body {
 .badge-row {
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: flex-end;
+  margin-left: auto;
+  gap: 6px;
 }
 
 .tag-badge {
-  padding: 4px 10px;
+  padding: 4px 6px;
   border-radius: 20px;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  text-align: right;
   background: rgba(255, 255, 255, 0.06);
   color: var(--card-accent);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -903,6 +908,8 @@ body {
 .status-indicator {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
+  white-space: nowrap;
   gap: 6px;
   font-size: 0.75rem;
   font-weight: 600;
