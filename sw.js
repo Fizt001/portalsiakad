@@ -3,13 +3,13 @@
  * Caching strategy & offline support for PWA
  */
 
-const CACHE_NAME = 'portal-siakad-v4.4';
+const CACHE_NAME = 'portal-siakad-v4.5';
 
 const STATIC_ASSETS = [
   './',
   './index.html',
   './assets/css/style.css',
-  './assets/css/style.css?v=4.2',
+  './assets/css/style.css?v=4.3',
   './assets/js/main.js',
   './manifest.json',
   './manifest.webmanifest',
