@@ -37,6 +37,7 @@
   --accent-cbt: #f59e0b;
   --accent-guru: #8b5cf6;
   --accent-inventaris: #f43f5e;
+  --accent-pancawaluya: #14b8a6;
 
   /* Typography */
   --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -80,6 +81,7 @@
   /* Card specific accents for light mode (SMK: Slate Grey, SMP: Biru) */
   --accent-smk: #475569;
   --accent-smp: #2563eb;
+  --accent-pancawaluya: #0d9488;
 }
 
 /* Base Reset */
@@ -693,73 +695,9 @@ body {
   transform: translateY(-2px);
 }
 
-/* ==========================================================================
-   PANCA WALUYA - COMING SOON CARD (NAVY/SKY BLUE & GOLDEN YELLOW)
-   ========================================================================== */
 .card-pancawaluya {
-  --card-accent: #0ea5e9;
-  --card-glow: rgba(14, 165, 233, 0.25);
-}
-.card-pancawaluya::before {
-  background: linear-gradient(90deg, #1d4ed8 0%, #0ea5e9 55%, #facc15 100%);
-}
-.card-pancawaluya .icon-wrapper {
-  color: #facc15;
-  background: linear-gradient(135deg, rgba(29, 78, 216, 0.28), rgba(14, 165, 233, 0.14));
-  border-color: rgba(250, 204, 21, 0.3);
-}
-[data-theme="light"] .card-pancawaluya .icon-wrapper {
-  color: #1e3a8a;
-  background: linear-gradient(135deg, rgba(250, 204, 21, 0.28), rgba(14, 165, 233, 0.14));
-  border-color: rgba(29, 78, 216, 0.24);
-}
-.tag-badge.tag-pancawaluya {
-  color: #facc15;
-  background: rgba(250, 204, 21, 0.12);
-  border-color: rgba(250, 204, 21, 0.3);
-}
-[data-theme="light"] .tag-badge.tag-pancawaluya {
-  color: #1e3a8a;
-  background: rgba(250, 204, 21, 0.35);
-  border-color: rgba(234, 179, 8, 0.6);
-}
-.chip.chip-pw {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  background: rgba(29, 78, 216, 0.18);
-  color: #e0f2fe;
-  border: 1px solid rgba(56, 189, 248, 0.28);
-  font-weight: 600;
-}
-.chip.chip-pw::before {
-  content: '';
-  width: 5px;
-  height: 5px;
-  background: #facc15;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-[data-theme="light"] .chip.chip-pw {
-  background: rgba(29, 78, 216, 0.1);
-  color: #1e3a8a;
-  border-color: rgba(29, 78, 216, 0.22);
-}
-[data-theme="light"] .chip.chip-pw::before {
-  background: #eab308;
-}
-.btn-launch.btn-launch-pancawaluya {
-  background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);
-  color: #ffffff;
-  border: 1px dashed rgba(250, 204, 21, 0.5);
-  box-shadow: 0 4px 14px -3px rgba(14, 165, 233, 0.35);
-}
-.btn-launch.btn-launch-pancawaluya:hover {
-  background: linear-gradient(135deg, #0369a1 0%, #0284c7 100%);
-  color: #fef08a;
-  border-color: rgba(250, 204, 21, 0.8);
-  box-shadow: 0 6px 20px -2px rgba(14, 165, 233, 0.45);
-  transform: translateY(-2px);
+  --card-accent: var(--accent-pancawaluya);
+  --card-glow: rgba(20, 184, 166, 0.22);
 }
 
 .btn-launch-off {

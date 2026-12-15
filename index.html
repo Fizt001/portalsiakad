@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://admsmk.yatindosystem.net" crossorigin>
   <link rel="dns-prefetch" href="https://admsmk.yatindosystem.net">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=4.0">
+  <link rel="stylesheet" href="assets/css/style.css?v=4.1">
   <style>
     /* Khusus mode mobile & tablet (<= 992px): tulisan hero wajib center */
     @media (max-width: 992px) {
@@ -374,8 +374,8 @@
             </div>
           </article>
 
-          <!-- 6. PANCA WALUYA (COMING SOON) -->
-          <article class="portal-card card-coming-soon card-pancawaluya" id="portal-comingsoon">
+          <!-- 6. PANCA WALUYA (MAINTENANCE) -->
+          <article class="portal-card card-pancawaluya" id="portal-comingsoon">
             <div class="card-header-row">
               <div class="icon-wrapper">
                 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -384,8 +384,8 @@
                 </svg>
               </div>
               <div class="badge-row">
-                <span class="tag-badge tag-pancawaluya">Pembinaan Karakter</span>
-                <span class="status-indicator status-soon"><span class="dot-amber"></span> Coming Soon</span>
+                <span class="tag-badge">Pembinaan Karakter</span>
+                <span class="status-indicator status-maintenance" id="status-pancawaluya"><span class="dot-amber"></span> Maintenance</span>
               </div>
             </div>
 
@@ -394,20 +394,20 @@
               <p class="card-desc">
                 Pembinaan karakter dan budaya kerja bagi peserta didik dan guru untuk meningkatkan kompetensi serta penguatan nilai luhur sekolah.
               </p>
-              <div class="feature-list-chips pancawaluya-chips">
-                <span class="chip chip-pw">Cageur</span>
-                <span class="chip chip-pw">Bageur</span>
-                <span class="chip chip-pw">Bener</span>
-                <span class="chip chip-pw">Pinter</span>
-                <span class="chip chip-pw">Singer</span>
+              <div class="feature-list-chips">
+                <span class="chip">Cageur</span>
+                <span class="chip">Bageur</span>
+                <span class="chip">Bener</span>
+                <span class="chip">Pinter</span>
+                <span class="chip">Singer</span>
               </div>
             </div>
 
             <div class="card-footer">
-              <button type="button" class="btn-launch btn-launch-soon btn-launch-pancawaluya" onclick="showToast('Modul Panca Waluya sedang dalam tahap pengembangan dan akan segera hadir!')" title="Segera Hadir — Panca Waluya">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                <span>Coming Soon</span>
-              </button>
+              <a href="javascript:void(0)" class="btn-launch btn-launch-maintenance-cbt" id="btnLaunch-pancawaluya" onclick="event.preventDefault(); showToast('Modul Panca Waluya sedang dalam tahap persiapan &amp; pemeliharaan sistem.');">
+                <span>Mode Maintenance</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              </a>
             </div>
           </article>
 
