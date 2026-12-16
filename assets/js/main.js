@@ -34,7 +34,7 @@ const DEFAULT_GATEWAY_DATA = {
   },
   guru_status: {
     status: 'active',
-    name: 'Administrasi Guru',
+    name: 'ADM & Supervisi Guru',
     url: 'https://admsmk.yatindosystem.net'
   },
   inventaris_status: {
@@ -159,7 +159,7 @@ function applyDataToUi() {
     smk: { name: 'SIAKAD SMK', activeLabel: 'Aktif', defaultLabel: 'Masuk SIAKAD SMK' },
     smp: { name: 'SIAKAD SMP', activeLabel: 'Aktif', defaultLabel: 'Masuk SIAKAD SMP' },
     cbt: { name: 'CBT Ujian Online', activeLabel: 'Siap Ujian', defaultLabel: 'Masuk Portal CBT' },
-    guru: { name: 'Administrasi Guru', activeLabel: 'Aktif', defaultLabel: 'Akses Ruang Guru' },
+    guru: { name: 'ADM & Supervisi Guru', activeLabel: 'Aktif', defaultLabel: 'Akses Ruang Supervisi' },
     inventaris: { name: 'Inventaris & Sarpras', activeLabel: 'Terhubung', defaultLabel: 'Kelola Inventaris' }
   };
 
@@ -236,7 +236,7 @@ function applyDataToUi() {
         if (statusEl) {
           statusEl.className = 'status-indicator status-maintenance';
           statusEl.innerHTML = `<span class="dot-amber"></span> Maintenance`;
-          statusEl.title = 'Modul Administrasi Guru sedang dalam pemeliharaan';
+          statusEl.title = 'Modul ADM & Supervisi Guru sedang dalam pemeliharaan';
         }
         if (btnLaunch) {
           btnLaunch.innerHTML = `<span>Mode Maintenance</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>`;
@@ -245,7 +245,7 @@ function applyDataToUi() {
         if (statusEl) {
           statusEl.className = 'status-indicator status-unconfigured';
           statusEl.innerHTML = `<span class="dot-gray"></span> Nonaktif`;
-          statusEl.title = 'Modul Administrasi Guru sedang dinonaktifkan';
+          statusEl.title = 'Modul ADM & Supervisi Guru sedang dinonaktifkan';
         }
         if (btnLaunch) {
           btnLaunch.classList.add('btn-launch-off');
