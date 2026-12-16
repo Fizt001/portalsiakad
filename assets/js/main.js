@@ -656,6 +656,41 @@ function initTheme() {
   }
 }
 
+// Hard-refresh portal (clears SW caches and reloads latest version)
+async function refreshPortal() {
+  const btn = document.getElementById('refreshPortalBtn');
+  if (btn) {
+    if (btn.classList.contains('is-refreshing')) return;
+    btn.classList.add('is-refreshing');
+    btn.disabled = true;
+  }
+
+  showToast('Memuat ulang tampilan terbaru...');
+
+  const cleanupTasks = [];
+  if ('caches' in window) {
+    cleanupTasks.push(
+      caches.keys()
+        .then((keys) => Promise.all(keys.map((key) => caches.delete(key))))
+        .catch(() => {})
+    );
+  }
+  if ('serviceWorker' in navigator) {
+    cleanupTasks.push(
+      navigator.serviceWorker.getRegistrations()
+        .then((regs) => Promise.all(regs.map((reg) => reg.update().catch(() => {}))))
+        .catch(() => {})
+    );
+  }
+
+  await Promise.race([
+    Promise.all(cleanupTasks),
+    new Promise((resolve) => setTimeout(resolve, 600))
+  ]);
+
+  window.location.reload();
+}
+
 // Header scroll shadow
 window.addEventListener('scroll', () => {
   const header = document.getElementById('mainHeader');

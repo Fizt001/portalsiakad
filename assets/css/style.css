@@ -379,6 +379,15 @@ body {
   transform: translateY(-2px);
 }
 
+.refresh-portal-btn.is-refreshing svg {
+  animation: spinRefresh 0.7s linear infinite;
+}
+
+@keyframes spinRefresh {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 /* Hero Section */
 .hero-section {
   padding: 60px 0 50px;
@@ -1720,12 +1729,14 @@ body {
   .nav-btn-text {
     font-size: 0.56rem;
   }
-  .theme-toggle-btn {
+  .theme-toggle-btn,
+  .refresh-portal-btn {
     width: 28px;
     height: 28px;
     border-radius: 8px;
   }
-  .theme-toggle-btn svg {
+  .theme-toggle-btn svg,
+  .refresh-portal-btn svg {
     width: 14px;
     height: 14px;
   }
