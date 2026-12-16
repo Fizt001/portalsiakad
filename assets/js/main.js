@@ -156,9 +156,9 @@ function applyDataToUi() {
   // 5. Module URLs & Status Badges
   const keys = ['smk', 'smp', 'cbt', 'guru', 'inventaris'];
   const moduleConfig = {
-    smk: { name: 'SIAKAD SMK', activeLabel: 'Aktif', defaultLabel: 'Masuk SIAKAD SMK' },
-    smp: { name: 'SIAKAD SMP', activeLabel: 'Aktif', defaultLabel: 'Masuk SIAKAD SMP' },
-    cbt: { name: 'CBT Ujian Online', activeLabel: 'Siap Ujian', defaultLabel: 'Masuk Portal CBT' },
+    smk: { name: 'SIAKAD SMK', activeLabel: 'Aktif', defaultLabel: 'Akses SIAKAD SMK' },
+    smp: { name: 'SIAKAD SMP', activeLabel: 'Aktif', defaultLabel: 'Akses SIAKAD SMP' },
+    cbt: { name: 'CBT Ujian Online', activeLabel: 'Siap Ujian', defaultLabel: 'Akses Portal CBT' },
     guru: { name: 'ADM & Supervisi Guru', activeLabel: 'Aktif', defaultLabel: 'Akses Ruang Supervisi' },
     inventaris: { name: 'Inventaris & Sarpras', activeLabel: 'Terhubung', defaultLabel: 'Kelola Inventaris' }
   };
