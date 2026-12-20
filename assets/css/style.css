@@ -2756,11 +2756,59 @@ body.portal-transitioning .portal-card:not(.card-selected-morph) {
 }
 
 .portal-transition-backdrop.theme-smp {
-  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 35%, #bae6fd 70%, #ffffff 100%);
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b5998 50%, #334155 100%);
+  overflow: hidden;
+}
+
+.portal-transition-backdrop.theme-smp::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../img/smk-login-bg.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  filter: grayscale(45%) contrast(75%) brightness(86%);
+}
+
+.portal-transition-backdrop.theme-smp::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(226, 232, 240, 0.72) 0%,
+    rgba(148, 179, 214, 0.66) 50%,
+    rgba(51, 78, 118, 0.74) 100%
+  );
 }
 
 .portal-transition-backdrop.theme-guru {
-  background: linear-gradient(135deg, #fdf4ff 0%, #f5f3ff 35%, #ede9fe 70%, #ffffff 100%);
+  background: linear-gradient(135deg, #4c1d95 0%, #5b21b6 50%, #334155 100%);
+  overflow: hidden;
+}
+
+.portal-transition-backdrop.theme-guru::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../img/smk-login-bg.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  filter: grayscale(45%) contrast(75%) brightness(86%);
+}
+
+.portal-transition-backdrop.theme-guru::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(237, 233, 254, 0.72) 0%,
+    rgba(167, 155, 198, 0.66) 50%,
+    rgba(76, 61, 110, 0.74) 100%
+  );
 }
 
 /* The Selected Card: morphs gracefully into login form dialog */
