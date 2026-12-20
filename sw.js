@@ -3,13 +3,13 @@
  * Caching strategy & offline support for PWA
  */
 
-const CACHE_NAME = 'portal-siakad-v5.1';
+const CACHE_NAME = 'portal-siakad-v5.2';
 
 const STATIC_ASSETS = [
   './',
   './index.html',
   './assets/css/style.css',
-  './assets/css/style.css?v=4.5',
+  './assets/css/style.css?v=4.6',
   './assets/js/main.js',
   './assets/js/main.js?v=4.3',
   './manifest.json',
@@ -17,6 +17,7 @@ const STATIC_ASSETS = [
   './favicon.png',
   './apple-touch-icon.png',
   './assets/img/hero-banner.jpg',
+  './assets/img/smk-login-bg.jpg',
   './assets/img/icons/icon-192.png',
   './assets/img/icons/icon-512.png',
   './assets/img/icons/icon-maskable-192.png',
